@@ -60,6 +60,9 @@ I specialize in building production-ready backend APIs, authentication & RBAC sy
 | **SK Workspace** | Unified AI-powered SaaS platform integrating video automation, B2E operations (Web, Growth, 50-param Audit Lab, Sales CRM, Support), exam prep, and Resume Engine + Chrome Extension | Next.js 16, React 19, TypeScript, MongoDB, Redis, Google Gemini | [Live](https://sk-control.onrender.com/) |
 | **Shorts Studio** | YouTube Shorts automation featuring in-browser FFmpeg video splitting, AI SEO generation, Cloudinary storage, timezone scheduling, and multi-channel Google OAuth publishing | Next.js 16, TypeScript, FFmpeg, Cloudinary, Google OAuth, MongoDB | [Live](https://sk-control.onrender.com/shorts-studio) |
 | **Exam Prep Engine** | Interactive AI examination platform with curated blueprints, previous-year questions (PYQs), timed exam simulator, automated scoring, analytics, and Gemini AI Mentor | Next.js 16, React 19, TypeScript, MongoDB, REST APIs, Google Gemini | [Live](https://sk-control.onrender.com/quiz-engine) |
+| **Resume Engine** | AI PDF resume parser (with embedded `/URI` link & layout extraction), ATS JD matcher, eligibility & fit scorer, format-matched PDF generator, and Chrome Extension autofill copilot | Next.js 16, TypeScript, MongoDB, Google Gemini, Chrome Extension (MV3) | [Live](https://sk-control.onrender.com/resume-tailor) |
+| **B2E Suite** | 5-engine Business & Engineering Suite: Web Engine, Growth Engine, Audit Lab (50-parameter code diagnostics), Sales Engine CRM, and Support Engine AI widget | Next.js 16, React 19, TypeScript, MongoDB, REST APIs, Google Gemini | [Live](https://sk-control.onrender.com/suite) |
+| **Games** | Interactive multiplayer & social games hub featuring Chess, Ludo, Brain Sync, Draw & Guess, and 7 party/couple decks with live room sync | Next.js 16, React 19, TypeScript, MongoDB, Real-time Rooms | [Live](https://sk-control.onrender.com/games) |
 
 ---
 
